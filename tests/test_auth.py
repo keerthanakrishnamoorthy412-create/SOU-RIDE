@@ -1,5 +1,5 @@
 from models import User
-
+# register
 def test_register_student_university_email(client, app):
     response = client.post("/register", data={
         "name": "New Student",
